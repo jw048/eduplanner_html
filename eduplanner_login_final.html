@@ -293,10 +293,7 @@
             alert('Login Success.');
             const name = loginResult[0].student_name; 
             localStorage.setItem("user_name", name);
-            window.location.href = './academicair.html'; //redirect to the student home page
-            // // const destination = new URL('./academicair.html', window.location.href);
-            // // console.log('Redirecting to:', destination.href);
-            // window.location.href = destination.href;
+            window.location.href = './eduplanner_home.html'; //redirect to the student home page
           } 
         } else {
           alert('Login request failed. Please try again.');
