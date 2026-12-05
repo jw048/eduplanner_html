@@ -243,9 +243,6 @@
       <div class="field">
         <input type="name" placeholder="Your Last name" autocomplete="name-last" id="stNameLast" name="stNameLast">
       </div>
-      <div class="field">
-        <input type="mail" placeholder="Email" autocomplete="mail" id="mail" name="mail">
-      </div>
       <button class="submit" type="submit">Submit</button>
     </form>
 
@@ -258,8 +255,6 @@
         const passcode = document.getElementById('passcode').value;
         const stdName = document.getElementById('stName').value;
         const stdNameLast = document.getElementById('stNameLast').value;
-        const mail = document.getElementById('mail').value;
-
         
         const response = await fetch(`https://44.215.161.145/createAcc`, {
           method: 'POST',
@@ -270,8 +265,7 @@
             username: username,
             passcode: passcode,
             stdName: stdName,
-            LastName: stdNameLast,
-            email: mail
+            LastName: stdNameLast
           })
         });
 
